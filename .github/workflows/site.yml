@@ -61,6 +61,7 @@ jobs:
           git add songs.json data/report.md
           if ! git diff --cached --quiet; then
             git commit -m "Update song list [skip ci]"
+            git pull --rebase origin main
             git push
           fi
 
