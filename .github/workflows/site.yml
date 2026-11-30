@@ -32,6 +32,9 @@ jobs:
         with:
           fetch-depth: 2
 
+      - name: Use the newest song list
+        run: git pull --ff-only origin main || true
+
       - uses: actions/setup-node@v4
         with:
           node-version: 20
