@@ -41,7 +41,7 @@
 @ נעמי שמר | Naomi Shemer | 8
 @ אילנית | Ilanit | 11
 @ ירדנה ארזי | Yardena Arazi | 11
-@ צביקה פיק | Tzvika Pick | 11
+@ צביקה פיק | Svika Pick | Tzvika Pick | 11
 + מרי לו
 @ יהורם גאון | Yehoram Gaon | 11
 @ אריק לביא | Arik Lavie | 6
@@ -70,7 +70,7 @@
 @ חיים משה | Haim Moshe | 8
 @ זהבה בן | Zehava Ben | 11
 + תפילה
-@ מרגלית צנעני | Margalit Tsanani | 7
+@ מרגלית צנעני | Margalit Tzanani | Margalit Tsanani | 7
 @ אבי ביטר | Avi Bitter | 6
 @ שימי תבורי | Shimi Tavori | 4
 @ אהובה עוזרי | Ahuva Ozeri | 4
@@ -103,7 +103,7 @@
 + עכשיו מעונן
 @ היהודים | HaYehudim | 8
 @ כנסיית השכל | Knesiyat HaSekhel | 7
-@ אביתר בנאי | Evyatar Banai | 11
+@ אביתר בנאי | Evyatar Banai | Eviatar Banai | 11
 @ עברי לידר | Ivri Lider | 8
 @ ארקדי דוכין | Arkadi Duchin | 8
 @ דוד ברוזה | David Broza | 7
@@ -134,7 +134,7 @@
 # ---------- Mizrahi and pop, 2000s to today ----------
 @ שרית חדד | Sarit Hadad | 17
 @ אייל גולן | Eyal Golan | 20
-@ משה פרץ | Moshe Peretz | 11
+@ משה פרץ | Moshe Perez | Moshe Peretz | 11
 @ קובי פרץ | Kobi Peretz | 8
 @ שלומי שבת | Shlomi Shabat | 8
 @ ליאור נרקיס | Lior Narkis | 8
@@ -145,10 +145,10 @@
 @ עדן בן זקן | Eden Ben Zaken | 8
 @ מאיה בוסקילה | Maya Buskila | 7
 @ הראל מויאל | Harel Moyal | 6
-@ שי גבסו | Shai Gabso | 6
+@ שי גבסו | Shai Gabso | Shay Gabso | 6
 @ ליאור מיארה | Lior Miara | 6
-@ אליעד נחום | Eliad Nachum | 7
-@ איתי לוי | Itay Levi | 8
+@ אליעד | Eliad | Eliad Nachum | 7
+@ איתי לוי | Itay Levy | Itay Levi | 8
 @ יובל דיין | Yuval Dayan | 8
 @ עדן חסון | Eden Hason | 8
 @ אברהם טל | Avraham Tal | 8
@@ -157,14 +157,14 @@
 @ מרגי | Margi | 7
 @ טונה | Tuna | 7
 @ נס וסטילה | Ness & Stilla | 7
-@ סטטיק ובן אל תבורי | Static & Ben El Tavori | 11
+@ סטטיק ובן אל | סטטיק | Static & Ben El | Static | 11
 @ נועה קירל | Noa Kirel | 14
 @ אנה זק | Anna Zak | 7
 @ נטע ברזילי | Netta | 6
 @ סטפן לגר | Stephane Legar | 6
 @ אגם בוחבוט | Agam Buhbut | 6
 @ אודיה | Odeya | 6
-@ יסמין מועלם | Yasmin Moallem | 6
+@ יסמין מועלם | Yasmin Moallem | Yasmin Mualem | 6
 @ אלה לי | Ella Lee | 6
 @ רוני דלומי | Roni Dalumi | 7
 @ רון נשר | Ron Nesher | 6

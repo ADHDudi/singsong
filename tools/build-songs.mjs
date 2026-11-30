@@ -116,26 +116,36 @@ async function main() {
     };
 
     try {
+      // Hebrew titles only when the singer has a Hebrew name: players guess in Hebrew.
+      const wantHebrew = hasHebrew(display);
+      const usable = (t) => goodTrack(t) && (!wantHebrew || hasHebrew(t.trackName));
       let results = [];
-      for (const name of art.names) {
-        results = (await search({ term: name, attribute: 'artistTerm' }))
-          .filter((t) => artistMatches(t.artistName, art.names));
-        if (results.length) break;
+      const seenArtists = new Set();
+      search: for (const attribute of ['artistTerm', '']) {
+        for (const name of art.names) {
+          const raw = await search(attribute ? { term: name, attribute } : { term: name });
+          raw.slice(0, 30).forEach((t) => seenArtists.add(t.artistName));
+          results = raw.filter((t) => artistMatches(t.artistName, art.names));
+          if (results.filter(usable).length) break search;
+        }
+      }
+      if (!results.length) {
+        report.push(`- **${display}**: Apple names seen instead: ${[...seenArtists].slice(0, 8).join(', ') || 'none'}`);
       }
 
       for (const title of art.plus) {
         const nt = norm(title);
-        let hit = results.find((t) => goodTrack(t) && norm(baseTitle(t.trackName)) === nt);
+        let hit = results.find((t) => usable(t) && norm(baseTitle(t.trackName)) === nt);
         if (!hit) {
           const more = await search({ term: `${display} ${title}`, limit: '25' });
-          hit = more.find((t) => goodTrack(t) && artistMatches(t.artistName, art.names) && norm(baseTitle(t.trackName)) === nt);
+          hit = more.find((t) => usable(t) && artistMatches(t.artistName, art.names) && norm(baseTitle(t.trackName)) === nt);
         }
         if (hit) add(hit); else missingPlus.push(title);
       }
 
       for (const t of results) {
         if (picked.length >= art.n) break;
-        if (goodTrack(t)) add(t);
+        if (usable(t)) add(t);
       }
     } catch (e) {
       console.warn('  ' + e.message + ' — keeping last good songs for this singer');
