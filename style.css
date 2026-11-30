@@ -149,7 +149,7 @@ main {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   box-shadow: 0 12px 32px -12px #16131f40;
-  max-height: 290px; overflow-y: auto;
+  max-height: min(290px, 42vh); overflow-y: auto;
   z-index: 5;
 }
 .suggest li {
