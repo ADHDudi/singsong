@@ -44,9 +44,9 @@
 @ צביקה פיק | Svika Pick | Tzvika Pick | 11
 + מרי לו
 @ יהורם גאון | Yehoram Gaon | 11
-@ אריק לביא | Arik Lavie | 6
+@ אריק לביא | Arik Lavi | Arik Lavie | 6
 @ שמוליק קראוס | Shmulik Kraus | 7
-@ אריק סיני | Arik Sinai | 7
+@ אריק סיני | Aric Sinai | Arik Sinai | 7
 @ הדודאים | HaDudaim | 6
 @ שושנה דמארי | Shoshana Damari | 4
 @ אורנה ומשה דץ | Orna & Moshe Datz | 4
@@ -70,11 +70,11 @@
 @ חיים משה | Haim Moshe | 8
 @ זהבה בן | Zehava Ben | 11
 + תפילה
-@ מרגלית צנעני | Margalit Tzanani | Margalit Tsanani | 7
+@ מרגלית צנעני | Margalit Tzan'ani | Margalit Tzanani | Margalit Tsanani | 7
 @ אבי ביטר | Avi Bitter | 6
 @ שימי תבורי | Shimi Tavori | 4
 @ אהובה עוזרי | Ahuva Ozeri | 4
-@ ג'קי מקייטן | Jackie Makaiten | 4
+@ ג'קי מקייטן | Jackie Mekaiten | Jackie Makaiten | 4
 @ אבי טולדנו | Avi Toledano | 6
 @ דקלון | Daklon | 4
 
@@ -85,7 +85,7 @@
 @ טיפקס | Teapacks | 11
 + מרצה לאהבה
 @ אתניקס | Ethnix | 11
-@ החברים של נטאשה | Natasha's Friends | 8
+@ החברים של נטאשה | Hachaverim Shel Natasha | Natasha's Friends | 8
 @ יהודה פוליקר | Yehuda Poliker | 14
 + עיניים שלי
 @ אהוד בנאי | Ehud Banai | 11
@@ -110,7 +110,7 @@
 @ הדג נחש | Hadag Nahash | 14
 + שיר המכולת
 @ מוניקה סקס | Monica Sex | 7
-@ אתי אנקרי | Ety Ankri | 7
+@ אתי אנקרי | Etti Ankri | Eti Ankri | 7
 @ שלמה בר | Shlomo Bar | 4
 @ קרן פלס | Keren Peles | 8
 @ מירי מסיקה | Miri Mesika | 8
@@ -129,7 +129,7 @@
 @ דניאל סלומון | Daniel Salomon | 4
 @ אלון עדר | Alon Eder | 4
 @ אריאל הורוביץ | Ariel Horowitz | 4
-@ הקליק | HaClick | 4
+@ הקליק | HaClique | HaClick | 4
 
 # ---------- Mizrahi and pop, 2000s to today ----------
 @ שרית חדד | Sarit Hadad | 17
@@ -154,19 +154,19 @@
 @ אברהם טל | Avraham Tal | 8
 @ נתן גושן | Nathan Goshen | 8
 @ רביד פלוטניק | Ravid Plotnik | 8
-@ מרגי | Margi | 7
+@ מרגי | Mergui | Margi | 7
 @ טונה | Tuna | 7
 @ נס וסטילה | Ness & Stilla | 7
 @ סטטיק ובן אל | סטטיק | Static & Ben El | Static | 11
 @ נועה קירל | Noa Kirel | 14
 @ אנה זק | Anna Zak | 7
 @ נטע ברזילי | Netta | 6
-@ סטפן לגר | Stephane Legar | 6
+@ סטפן לגר | Stéphane | Stephane Legar | 6
 @ אגם בוחבוט | Agam Buhbut | 6
 @ אודיה | Odeya | 6
-@ יסמין מועלם | Yasmin Moallem | Yasmin Mualem | 6
+@ יסמין מועלם | Jasmin Moallem | Yasmin Moallem | 6
 @ אלה לי | Ella Lee | 6
-@ רוני דלומי | Roni Dalumi | 7
+@ רוני דלומי | Roni Daloomi | Roni Dalumi | 7
 @ רון נשר | Ron Nesher | 6
 @ אמיר דדון | Amir Dadon | 7
 @ ישי לוי | Ishay Levi | 6
