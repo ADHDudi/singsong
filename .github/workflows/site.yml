@@ -1,0 +1,74 @@
+name: Build songs and publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      rebuild_songs:
+        description: Re-check every song against Apple
+        type: boolean
+        default: true
+  schedule:
+    - cron: '0 3 1 * *' # monthly refresh of preview links
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Decide whether to rebuild the song list
+        id: decide
+        run: |
+          if [ "${{ github.event_name }}" != "push" ] || [ ! -f songs.json ] \
+             || git diff --name-only HEAD~1 HEAD | grep -qE '^(data/seeds.txt|tools/build-songs.mjs)$'; then
+            echo "rebuild=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "rebuild=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check songs against Apple
+        if: steps.decide.outputs.rebuild == 'true' && (github.event_name != 'workflow_dispatch' || inputs.rebuild_songs)
+        run: node tools/build-songs.mjs
+
+      - name: Save the song list
+        if: steps.decide.outputs.rebuild == 'true'
+        run: |
+          git config user.name "singsong-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add songs.json data/report.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Update song list [skip ci]"
+            git push
+          fi
+
+      - name: Collect site files
+        run: |
+          mkdir -p _site
+          cp index.html style.css app.js songs.json favicon.svg _site/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
